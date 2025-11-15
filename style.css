@@ -1,0 +1,23 @@
+body {
+      margin: 0;
+      overflow: hidden;
+      background: #f4f4f4;
+    }
+    .circle {
+      width: 60px;
+      height: 60px;
+      background: #ffb400;
+      border-radius: 50%;
+      position: absolute;
+      top: 50vh;
+      left: 0;
+      animation: moveCircle 3s linear infinite;
+    }
+    @keyframes moveCircle {
+      0% {
+        left: 0;
+      }
+      100% {
+        left: calc(100vw - 60px);
+      }
+    }
